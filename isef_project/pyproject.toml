@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=42", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "isef_project"
+version = "0.1.0"
+description = "Unsupervised Discovery of Topological Phases and Prediction of Superconductor Critical Temperatures"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "torch",
+    "pandas",
+    "numpy",
+]
+
+[tool.setuptools]
+packages = ["src"]
