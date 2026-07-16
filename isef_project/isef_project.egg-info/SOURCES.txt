@@ -1,0 +1,10 @@
+README.md
+pyproject.toml
+isef_project.egg-info/PKG-INFO
+isef_project.egg-info/SOURCES.txt
+isef_project.egg-info/dependency_links.txt
+isef_project.egg-info/requires.txt
+isef_project.egg-info/top_level.txt
+src/train.py
+tests/test_augmentations.py
+tests/test_models.py
